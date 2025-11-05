@@ -2,7 +2,7 @@ spring:
   application:
     name: user
   datasource:
-    url: jdbc:postgresql://localhost:5436/email_ms
+    url: jdbc:postgresql://localhost:5432/email_ms
     username: postgres
     password: postgres
     driver-class-name: org.postgresql.Driver
@@ -14,6 +14,9 @@ spring:
       hibernate:
         dialect: org.hibernate.dialect.PostgreSQLDialect
 
+  spring:
+    rabbitmq:
+      addresses: amqps://kmvejbqk:U5fzCKgU4V_zJRJfIOZhKSvpuFtG6umn@seal.lmq.cloudamqp.com/kmvejbqk
 
 server:
   port: 8080
